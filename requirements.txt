@@ -1,0 +1,6 @@
+# Runtime dependencies
+# (no external dependencies - uses only Python standard library)
+
+# Development dependencies
+pytest>=7.0
+ruff>=0.1.0
